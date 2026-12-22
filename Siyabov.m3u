@@ -65,3 +65,23 @@ http://65.108.239.207/sinemaaksiyon/index.m3u8
 http://65.108.239.207/sinemaaile/index.m3u8
 #EXTINF:-1 group-title="Sinema",Sinema 1
 https://host.onlineradyotv.net:8081/sdmtv/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Sinema",Sinema 2
+https://aquablack.denek1544.workers.dev/channel/U2luZW1hIFRWIDI.m3u8
+#EXTINF:-1 group-title="Sinema",Sinema Aile
+https://aquablack.denek1544.workers.dev/channel/U2luZW1hIFRWIEFpbGU.m3u8
+#EXTINF:-1 group-title="Sinema",Sinema Aile 2
+https://aquablack.denek1544.workers.dev/channel/U2luZW1hIFRWIEFpbGUgMg.m3u8
+#EXTINF:-1 group-title="Sinema",Sinema Aksiyon
+https://aquablack.denek1544.workers.dev/channel/U2luZW1hIFRWIEFrc2l5b24.m3u8
+#EXTINF:-1 group-title="Sinema",Sinema Aksiyon 2
+https://aquablack.denek1544.workers.dev/channel/U2luZW1hIFRWIEFrc2l5b24gMg.m3u8
+#EXTINF:-1 group-title="Sinema",Sinema 1001
+https://aquablack.denek1544.workers.dev/channel/U2luZW1hIFRWIDEwMDE.m3u8
+#EXTINF:-1 group-title="Sinema",Sinema 1002
+https://aquablack.denek1544.workers.dev/channel/U2luZW1hIFRWIDEwMDI.m3u8
+#EXTINF:-1 group-title="Sinema",Sinema Komedi
+https://aquablack.denek1544.workers.dev/channel/U2luZW1hIFR2IEtvbWVkaQ.m3u8
+#EXTINF:-1 group-title="Sinema",Sinema Komedi 2
+https://aquablack.denek1544.workers.dev/channel/U2luZW1hIFRWIEtvbWVkaSAy.m3u8
+#EXTINF:-1 group-title="Sinema",Sinema Yerli
+https://aquablack.denek1544.workers.dev/channel/U2luZW1hIFRWIFllcmxp.m3u8
