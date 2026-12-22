@@ -299,3 +299,158 @@ https://vhxyrsly.rocketcdn.com/meltemtv/playlist.m3u8
 https://live.artidijitalmedya.com/artidijital_mercantv/mercantv/playlist.m3u8
 
 #EXTINF:-1 tvg-id
+#EXTM3U
+#EXTINF:-1 group-title="Xəbər",TRT Haber
+https://tv-trthaber.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 group-title="Xəbər",TRT World
+https://tv-trtworld.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 group-title="Sənədli",TRT Belgesel
+https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Baku TV
+https://rtmp.baku.tv/hls/bakutv.m3u8
+#EXTINF:-1 group-title="Azərbaycan",AzTV
+https://str.yodacdn.net/azertv/index.m3u8
+#EXTINF:-1 group-title="Azərbaycan",İctimai TV
+https://live.itv.az/itv.m3u8
+#EXTINF:-1 group-title="İdman",CBC Sport
+https://cbcsports-live.lg.mncdn.com/cbcsports_live/cbcsports/playlist.m3u8
+#EXTINF:-1 group-title="İdman",TRT Spor
+https://tv-trtspor1.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 group-title="İdman",TRT Spor Yıldız
+https://tv-trtspor2.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 group-title="İdman",A Spor
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8
+#EXTINF:-1 group-title="İdman",Sports TV
+https://live.sportstv.com.tr/hls/low/sportstv.m3u8
+#EXTINF:-1 group-title="Kino",TRT 2
+https://tv-trt2.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 group-title="Kino",Euro D
+https://live.duhnet.tv/S2/HLS_LIVE/eurodnp/playlist.m3u8
+#EXTINF:-1 group-title="Kino",Kanal D
+https://demiroren-live.daioncdn.net/kanald/kanald.m3u8
+#EXTINF:-1 group-title="Kino",Star TV
+https://dogus-live.daioncdn.net/startv/startv.m3u8
+#EXTINF:-1 group-title="İdman",HT Spor
+https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web
+#EXTINF:-1 group-title="İdman",Ekol Sports
+https://ekoltv-live.ercdn.net/ekolsport/ekolsport.m3u8
+#EXTINF:-1 group-title="İdman",A Spor
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8
+#EXTINF:-1 group-title="İdman",beIN Sports 1
+http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8
+#EXTINF:-1 group-title="İdman",beIN Sports 2
+http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8
+#EXTINF:-1 group-title="İdman",beIN Sports 3
+http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_3/index.m3u8
+#EXTINF:-1 group-title="İdman",beIN Sports 4
+http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_4/index.m3u8
+#EXTINF:-1 group-title="İdman",Eurosport 1
+https://vavoo.alwaysdata.net/resolver.php?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F207886293750ec015d3e85
+#EXTINF:-1 group-title="İdman",Eurosport 2
+https://andro.mangeinde4.lat/checklist/androstreamlivees2.m3u8
+#EXTINF:-1 group-title="İdman",FB TV
+http://1hskrdto.rocketcdn.com/fenerbahcetv.smil/playlist.m3u8
+#EXTINF:-1 group-title="İdman",HTSpor TV
+https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web
+#EXTINF:-1 group-title="İdman",Tivibu Spor
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/tivibusporhd.m3u8
+#EXTINF:-1 group-title="İdman",TJK TV 1
+https://tjktv-live.tjk.org/tjktv.m3u8
+#EXTINF:-1 group-title="İdman",TJK TV 2
+https://tjktv-live.tjk.org/tjktv2/tjktv2.m3u8
+#EXTINF:-1 group-title="Sinema",Sinema TV
+http://65.108.239.207/sinema/index.m3u8
+#EXTINF:-1 group-title="Sinema",Sinema Aksiyon
+http://65.108.239.207/sinemaaksiyon/index.m3u8
+#EXTINF:-1 group-title="Sinema",Sinema Aile
+http://65.108.239.207/sinemaaile/index.m3u8
+#EXTINF:-1 group-title="Sinema",Sinema 1
+https://host.onlineradyotv.net:8081/sdmtv/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Sinema",Sinema 2
+https://aquablack.denek1544.workers.dev/channel/U2luZW1hIFRWIDI.m3u8
+#EXTINF:-1 group-title="Sinema",Sinema Aile
+https://aquablack.denek1544.workers.dev/channel/U2luZW1hIFRWIEFpbGU.m3u8
+#EXTINF:-1 group-title="Sinema",Sinema Aile 2
+https://aquablack.denek1544.workers.dev/channel/U2luZW1hIFRWIEFpbGUgMg.m3u8
+#EXTINF:-1 group-title="Sinema",Sinema Aksiyon
+https://aquablack.denek1544.workers.dev/channel/U2luZW1hIFRWIEFrc2l5b24.m3u8
+#EXTINF:-1 group-title="Sinema",Sinema Aksiyon 2
+https://aquablack.denek1544.workers.dev/channel/U2luZW1hIFRWIEFrc2l5b24gMg.m3u8
+#EXTINF:-1 group-title="Sinema",Sinema 1001
+https://aquablack.denek1544.workers.dev/channel/U2luZW1hIFRWIDEwMDE.m3u8
+#EXTINF:-1 group-title="Sinema",Sinema 1002
+https://aquablack.denek1544.workers.dev/channel/U2luZW1hIFRWIDEwMDI.m3u8
+#EXTINF:-1 group-title="Sinema",Sinema Komedi
+https://aquablack.denek1544.workers.dev/channel/U2luZW1hIFR2IEtvbWVkaQ.m3u8
+#EXTINF:-1 group-title="Sinema",Sinema Komedi 2
+https://aquablack.denek1544.workers.dev/channel/U2luZW1hIFRWIEtvbWVkaSAy.m3u8
+#EXTINF:-1 group-title="Sinema",Sinema Yerli
+https://aquablack.denek1544.workers.dev/channel/U2luZW1hIFRWIFllcmxp.m3u8
+#EXTINF:-1 group-title="Azərbaycan", Hacıqabul TV
+http://217.117.29.109/haciqabultv/stream.m3u8
+#EXTINF:-1 group-title="Azərbaycan",KinoXit
+https://a8.radyotelekom.com.tr:3668/stream/play.m3u8
+#EXTINF:-1 group-title="Azərbaycan",AzTV
+https://operativmm.az/tvs/az/stream9/index.m3u8
+#EXTINF:-1 group-title="Azərbaycan",İctimai TV
+https://live.itv.az/itv.m3u8
+#EXTINF:-1 group-title="Azərbaycan",ATV
+https://lives.atv.az:5443/ATV_TV_STREAM/streams/atvcanli.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Xəzər TV
+https://xezer.tvstream.az/hls/stream/index.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Space TV
+https://operativmm.az/tvs/space/stream8/index.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Kanal S
+https://lives.atv.az:5443/KANAL-S/streams/kanals.m3u8
+#EXTINF:-1 group-title="Azərbaycan",CBC Sport
+https://cbcsports-live.lg.mncdn.com/cbcsports_live/cbcsports/playlist.m3u8
+#EXTINF:-1 group-title="Azərbaycan",CBC
+http://185.118.50.218/cbc/video.m3u8
+#EXTINF:-1 group-title="Azərbaycan",ARB 24
+https://operativmm.az/tvs/arb24/stream/index.m3u8
+#EXTINF:-1 group-title="Azərbaycan",ARB Günəş
+http://185.118.50.218/arbgunesh/video.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Baku TV
+https://rtmp.baku.tv/hls/bakutv.m3u8
+#EXTINF:-1 group-title="Azərbaycan",APA TV
+http://stream.apa.tv/apastream/index.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Ayaz TV
+https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/main.m3u8
+#EXTINF:-1 group-title="Azərbaycan",EL TV
+https://live.eltv.az/live/eltv/playlist.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Azad TV
+https://lives.atv.az:5443/ATV_TV_STREAM/streams/atvcanli.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Azstar TV
+https://live.livestreamtv.ca/azstar/amlst:azstar/playlist.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Show Plus TV
+https://rtmp.showplus.tv/hls/myshow.m3u8
+#EXTINF:-1 group-title="Azərbaycan",FTV
+https://stream.ftv.az/live/ftv.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Balacan TV
+https://v2.catcast.tv/content/50634/seg-25745099-v1-a1/index.m3u8
+#EXTINF:-1 group-title="Azərbaycan",KN Music TV
+https://cdn4.yayin.com.tr/kntv/video.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Dünya TV
+https://stream.dunyatv.az/live/dunyatv.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Şirvan TV
+https://a8.radyotelekom.com.tr/p/3326/hybrid/play.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Vilayət TV
+https://nl.livekadeh.com/hls2/vilayet.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Now Music AZ
+https://v2.catcast.tv/content/48694/seg-25410024-v1-a1/index.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Ulduz Music AZ
+https://v2.catcast.tv/content/50265/seg-25409976-v1-a1/index.m3u8
+#EXTINF:-1 group-title="Azərbaycan",TV36
+https://zemmedya.online/tv36/hls/yayin/index.m3u8
+#EXTINF:-1 group-title="Azərbaycan",AzBrain
+http://80.69.59.104:8090/index.m3u8
+#EXTINF:-1 group-title="Sinema",AzBrain
+http://80.69.59.104:8090/index.m3u8
+#EXTINF:-1 group-title="Sinema", Deniz postası
+https://live.artidijitalmedya.com/artidijital_denizpostasi/denizpostasi/playlist.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Son ümid TV 
+https://cdn-sonumidtv.yayin.com.tr/sonumidtv/sonumidtv/chunklist_w2128397060.m3u8
+#EXTINF:-1 group-title="Sinema",Tabi TV 
+https://ceokzokgtd.erbvr.com/tabiitv/tabiitv_1080p.m3u8
+#EXTINF:-1 group-title="Sinema",Live TV 
+https://tv.mobyservice.ru/livetv/index.m3u8
