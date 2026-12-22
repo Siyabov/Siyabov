@@ -145,3 +145,5 @@ https://zemmedya.online/tv36/hls/yayin/index.m3u8
 http://80.69.59.104:8090/index.m3u8
 #EXTINF:-1 group-title="Sinema",AzBrain
 http://80.69.59.104:8090/index.m3u8
+#EXTINF:-1 group-title="İdman", Tivibu Spor 1
+http://rhsbjv7k.tvclub.xyz/iptv/DBKNM5HQTQ2XH7/19074/index.m3u8
