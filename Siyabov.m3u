@@ -143,5 +143,5 @@ https://v2.catcast.tv/content/50265/seg-25409976-v1-a1/index.m3u8
 https://zemmedya.online/tv36/hls/yayin/index.m3u8
 #EXTINF:-1 group-title="Azərbaycan",AzBrain
 http://80.69.59.104:8090/index.m3u8
-#EXTINF:-1 group-title="Cinema",AzBrain
+#EXTINF:-1 group-title="Sinema",AzBrain
 http://80.69.59.104:8090/index.m3u8
