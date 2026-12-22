@@ -89,3 +89,53 @@ https://aquablack.denek1544.workers.dev/channel/U2luZW1hIFRWIFllcmxp.m3u8
 http://217.117.29.109/haciqabultv/stream.m3u8
 #EXTINF:-1 group-title="Azərbaycan",KinoXit
 https://a8.radyotelekom.com.tr:3668/stream/play.m3u8
+#EXTINF:-1 group-title="Azərbaycan",AzTV
+https://operativmm.az/tvs/az/stream9/index.m3u8
+#EXTINF:-1 group-title="Azərbaycan",İctimai TV
+https://live.itv.az/itv.m3u8
+#EXTINF:-1 group-title="Azərbaycan",ATV
+https://lives.atv.az:5443/ATV_TV_STREAM/streams/atvcanli.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Xəzər TV
+https://xezer.tvstream.az/hls/stream/index.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Space TV
+https://operativmm.az/tvs/space/stream8/index.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Kanal S
+https://lives.atv.az:5443/KANAL-S/streams/kanals.m3u8
+#EXTINF:-1 group-title="Azərbaycan",CBC Sport
+https://cbcsports-live.lg.mncdn.com/cbcsports_live/cbcsports/playlist.m3u8
+#EXTINF:-1 group-title="Azərbaycan",CBC
+http://185.118.50.218/cbc/video.m3u8
+#EXTINF:-1 group-title="Azərbaycan",ARB 24
+https://operativmm.az/tvs/arb24/stream/index.m3u8
+#EXTINF:-1 group-title="Azərbaycan",ARB Günəş
+http://185.118.50.218/arbgunesh/video.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Baku TV
+https://rtmp.baku.tv/hls/bakutv.m3u8
+#EXTINF:-1 group-title="Azərbaycan",APA TV
+http://stream.apa.tv/apastream/index.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Ayaz TV
+https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/main.m3u8
+#EXTINF:-1 group-title="Azərbaycan",EL TV
+https://live.eltv.az/live/eltv/playlist.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Azad TV
+https://lives.atv.az:5443/ATV_TV_STREAM/streams/atvcanli.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Azstar TV
+https://live.livestreamtv.ca/azstar/amlst:azstar/playlist.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Show Plus TV
+https://rtmp.showplus.tv/hls/myshow.m3u8
+#EXTINF:-1 group-title="Azərbaycan",FTV
+https://stream.ftv.az/live/ftv.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Balacan TV
+https://v2.catcast.tv/content/50634/seg-25745099-v1-a1/index.m3u8
+#EXTINF:-1 group-title="Azərbaycan",KN Music TV
+https://cdn4.yayin.com.tr/kntv/video.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Dünya TV
+https://stream.dunyatv.az/live/dunyatv.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Şirvan TV
+https://a8.radyotelekom.com.tr/p/3326/hybrid/play.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Vilayət TV
+https://nl.livekadeh.com/hls2/vilayet.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Now Music AZ
+https://v2.catcast.tv/content/48694/seg-25410024-v1-a1/index.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Ulduz Music AZ
+https://v2.catcast.tv/content/50265/seg-25409976-v1-a1/index.m3u8
